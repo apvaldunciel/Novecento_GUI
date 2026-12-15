@@ -408,7 +408,7 @@ appears in the Setup tab for probes with that many channels.
 
 ## License
 
-Copyright (C) 2026 the authors.
+Copyright (C) 2026 Alejandro Pascual Valdunciel
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the **GNU General Public License v3.0** as published by the Free
