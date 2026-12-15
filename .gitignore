@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# PyInstaller build output (the .exe is published as a GitHub Release, not in git)
+build/
+dist/
+
+# Test output
+tests/screenshots/
+
+# Recordings made while testing
+*.pkl
+recordings/
+
+# IDEs
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Local reference material that must NOT be published
+# (third-party documentation / example code, large data, personal files)
+# ---------------------------------------------------------------------------
+# OT Bioelettronica documentation and example scripts (their copyright)
+*.pdf
+Read_Novecento.py
+/crc8.py
+# Experimental data (Example_data.mat is 130 MB; GitHub's limit is 100 MB)
+*.mat
+# Previous Matlab GUI and notes
+GUI_Quattrocento/
+fcn_get_n_grids_v02.m
+*.docx
+# Local backups
+*.zip

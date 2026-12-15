@@ -1,0 +1,5 @@
+# Windows batch files must keep CRLF line endings for cmd.exe
+*.bat text eol=crlf
+# Everything else: normalise to LF in the repository
+* text=auto
+*.png binary

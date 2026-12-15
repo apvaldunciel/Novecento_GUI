@@ -1,0 +1,13 @@
+# Conda environment for the Novecento+ acquisition GUI
+#   conda env create -f environment.yml
+#   conda activate novecento-gui
+#   python main.py --simulate
+name: novecento-gui
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.24
+  - scipy>=1.10
+  - pyqt=5.15
+  - pyqtgraph>=0.13,<0.15

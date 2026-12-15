@@ -1,0 +1,6 @@
+# Runtime dependencies of the Novecento+ acquisition GUI
+#   pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+PyQt5>=5.15,<6
+pyqtgraph>=0.13,<0.15
